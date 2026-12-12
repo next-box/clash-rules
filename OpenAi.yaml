@@ -123,7 +123,9 @@ payload:
   # =========================================================
   # 5. MICROSOFT AI / COPILOT / BING / TEAMS
   # =========================================================
-  # ---- Microsoft Copilot ----
+  # ---------------------------------------------------------
+  # Microsoft Copilot
+  # ---------------------------------------------------------
   - DOMAIN-KEYWORD,copilot
   - DOMAIN-SUFFIX,copilot.microsoft.com
   - DOMAIN-SUFFIX,copilot.cloud.microsoft
@@ -133,23 +135,51 @@ payload:
   - DOMAIN-SUFFIX,images.copilot.microsoft.com
   - DOMAIN-SUFFIX,ai.copilot.microsoft.com
   - DOMAIN-SUFFIX,prod.copilot.microsoft.com
-  # ---- Microsoft 365 Copilot ----
+  # ---------------------------------------------------------
+  # Microsoft 365 Copilot
+  # ---------------------------------------------------------
   - DOMAIN-SUFFIX,m365copilot.com
   - DOMAIN-SUFFIX,microsoft365copilot.com
-  # ---- Copilot Studio ----
+  # ---------------------------------------------------------
+  # Copilot Studio
+  # ---------------------------------------------------------
   - DOMAIN-SUFFIX,copilotstudio.microsoft.com
   - DOMAIN-SUFFIX,copilotstudio.preview.microsoft.com
-  # ---- Copilot Backend ----
+  # ---------------------------------------------------------
+  # Copilot Backend
+  # ---------------------------------------------------------
   - DOMAIN-SUFFIX,api.microsoftapp.net
   - DOMAIN-SUFFIX,browser.events.data.microsoft.com
-  # ---- Copilot Login ----
+  # ---------------------------------------------------------
+  # Copilot Login
+  # ---------------------------------------------------------
   - DOMAIN-SUFFIX,login.live.com
   - DOMAIN-SUFFIX,login.microsoftonline.com
   - DOMAIN-SUFFIX,auth.msidentity.com
-  # ---- Edge Runtime ----
+  # ---------------------------------------------------------
+  # Edge Runtime
+  # ---------------------------------------------------------
   - DOMAIN-SUFFIX,msedge.net
   - DOMAIN-SUFFIX,static.msedge.net
   - DOMAIN-SUFFIX,edgecdn.microsoft.com
+  # =========================================================
+  # Copilot Image / Designer（重点补充）
+  # =========================================================
+  # Microsoft Designer
+  - DOMAIN-SUFFIX,designer.microsoft.com
+  - DOMAIN-SUFFIX,create.microsoft.com
+  # Designer Office Runtime
+  - DOMAIN-SUFFIX,designerapp.officeapps.live.com
+  # Media Gallery
+  - DOMAIN-SUFFIX,substrate.office.com
+  - DOMAIN-SUFFIX,res.cdn.office.net
+  # Image Storage
+  - DOMAIN-SUFFIX,bingusercontent.com
+  - DOMAIN-SUFFIX,mm.bing.net
+  - DOMAIN-SUFFIX,th.bing.com
+  # Copilot CDN
+  - DOMAIN-SUFFIX,copilot.azureedge.net
+  - DOMAIN-SUFFIX,copilot-prod.azureedge.net
   # =========================================================
   # Bing International
   # =========================================================
@@ -175,7 +205,7 @@ payload:
   - DOMAIN,assets.msn.com
   - DOMAIN,api.msn.com
   # =========================================================
-  # Microsoft Teams
+  # Teams
   # =========================================================
   - DOMAIN-SUFFIX,teams.microsoft.com
   - DOMAIN-SUFFIX,teams.live.com
@@ -187,12 +217,12 @@ payload:
   - DOMAIN-SUFFIX,skype.com
   - DOMAIN-SUFFIX,teams.skype.com
   # =========================================================
-  # AI Telemetry
+  # Telemetry
   # =========================================================
   - DOMAIN-SUFFIX,vortex.data.microsoft.com
   - DOMAIN-SUFFIX,mobile.events.data.microsoft.com
   # =========================================================
-  # Teams IP
+  # Teams Media IP
   # =========================================================
   - IP-CIDR,52.112.0.0/14,no-resolve
   - IP-CIDR,52.120.0.0/14,no-resolve
